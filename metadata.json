@@ -1,0 +1,6 @@
+{
+  "name": "24시 네온마트: 심야 편의점 진상 손님",
+  "description": "신분증·쿠폰·영수증의 모순을 찾아 승인 또는 거절하는 레트로 픽셀 심야 편의점 판정 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
